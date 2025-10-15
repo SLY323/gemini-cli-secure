@@ -9,5 +9,5 @@
 ✅ 可自定义 Access Key，只有知道密钥的用户才能访问。
 
 部署后只需设置以下环境变量：
-- `OPENAI_API_KEY`：你的真实 OpenAI Key  
+- `API_KEY`：你的真实 OpenAI Key  
 - `ACCESS_KEY`：你自定义的访问密码
